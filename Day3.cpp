@@ -34,6 +34,10 @@ int main() {
      kajal = b ;
      a=b; 
      cout << "a" << a << "b" << b ;
+ 
+char ch;
+cin >> ch ;
+cout << "ascii value" << (int)ch << "\n" ; // (int)ch  very important andar wala int usko kehta hai ki integer value me convert kar 
 
    return 0 ;
    
