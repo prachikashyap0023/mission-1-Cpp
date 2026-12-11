@@ -46,5 +46,36 @@ int main() {
    cout <<"total bill is =" << totalamou << "\n" ;
 
 
+  int bill, units = 800  ;
+  if (100<units) 
+ bill = units *4.2 ;
+ else if (units < 101 && units > 200) 
+ bill = 100*4.2 + (units - 100 )*6 ;
+ else if (units < 201 && units > 400 ) 
+ bill = (units - 400)*13 +200*8 +100*6 +100 *4.2 ;
+
+ cout << "total bill is =" << bill <<"\n" ;
+
+ int age = 21 ;
+ if (age >=18 ) {
+    cout << "eligible to vote " << "\n" ;
+ } else if (age < 18 ) {
+    cout << "not eligible for vote  " << "\n" ;
+ }
+
+ int h = 23354770 ;
+ if (h%5 ==0){
+    cout << "divisible by 5" << "\n" ;
+}else if (h%5 != 0 ) {
+    cout << "not divisible by 5 " << "\n" ;
+}
+
+char ch  = 'u';
+if ( ch >='A'  && ch <= 'Z') {
+    cout << "uppercase" << "\n" ;
+} else if (ch >= 'a' && ch <= 'z') {
+    cout << "lowercase" << "\n " ;
+}
+
     return 0;
 } // else if tabhi chalega jab upar wala false ho
