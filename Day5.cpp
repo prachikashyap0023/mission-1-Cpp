@@ -61,7 +61,42 @@ default :
     break ;
 
    }
+/*if (age >= 18 ) {cout << "valid voter " ; } else (age < 18 )  { cout << "not a valid voter" ;} 
+itne lambe code ko me short me likh sakti hu by using ternary operator*/
 
+// ternary operator (short code ) in one line .
+
+int age = 12;
+// condition ? statement 1 : statement 2 ;
+(age >= 18) ? cout << "valid voter" : cout << "not  a valid voter ";
+// if condition is true then statement 1 is also true 
+// if condition id false then statement 2 is also false .
+
+
+// loops      for , while , do-while             for (condition){      }
+
+//  ****for (start,stop,step)         /*           SSS
+int i=5 ;
+for (int i = 1; i <= 5 ; i++){
+    cout << "hello moto "  <<"\n" ;
+}                                                
+ int y = 10 ;
+ for (int y = 1 ;  y<= 10 ; y ++) {           // very very imp beech me ; ayega , nahi 
+    cout << " hello world " ;  
+ } 
+ 
+ int n =5 ;                    // yaha number N to 1 likhna hai ulta .
+ for (int s = n ; s >= 1 ; s-- ){
+   cout << s << "\n" ; 
+ }
+
+
+// very imp que in sum      stop me always condidtion aise banao ki maximum ki tarf rahe bada
+int r , V=23 ,sum =0 ;
+for(int r = 1 ; V>= r ; r++ ) {
+  sum = sum + r;
+} cout << "sum =" << sum ;
+ // sum = 0 likho always in sum que     always maximum value assign karna mat bul jana 
  return 0 ; }
 
 
