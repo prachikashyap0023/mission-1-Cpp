@@ -28,5 +28,22 @@ for (int a =1 ; H >= a ; a++ ) {
       c++ ;
  } cout << c << "\n";
 
-  return 0;
-}  
+
+   int i ;
+    for ( ; ; ) {                        //start,stop,step ko hata do koi farak nahi hoga wo infinite loop ban jayega
+     //condition                    // kisi ek cheeze ko hata do to bhi chalega
+    }cout << i ; 
+
+
+   for ( ; ; ) {             // infinite loop print hello infinite time , for loop ke andar a to gaya bahar jan nahi ata tha
+    cout << "hello" ;
+   }
+
+   for ( ; ;)      //syntax asked in interview   program ends   not a infinite loop 
+
+
+   for ( ; ; ) ;       // semicolon laga diya to program end nahi hua wo abhi bhi infinte chal raha hai  infinite loop hai
+
+    return 0; 
+}
+
