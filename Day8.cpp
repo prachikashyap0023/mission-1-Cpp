@@ -1,5 +1,8 @@
 #include <iostream>                                //  very imp que of while loop
 #include<cmath>
+#include<ctime>                        //taki same no bar bar na aye 
+#include<cstdlib>                      //random no ke generate karne ke liye 
+
 using namespace std ;
 int main() {
     int A = 458,c=0;                       //c=0 always bahar
@@ -31,5 +34,24 @@ do{
 }
 while(H>=i);             // semicolon is vimp     last me condition leta hai 
 
+
+//----------------------------------------
+                    //guess game (do while loop)
+    int guess =0 ;
+    int random;
+    srand(time(0));                    //imp line
+    random=rand()%10+1;                //lastdigit +1
+ 
+
+ do {
+   cout <<"guess a number=\n";
+   cin>>guess;
+    if (guess>random)
+        cout <<"too big\n" ;
+  else if (guess<random)
+    cout<<"too small\n5"; 
+ else if (guess==random)                     //== mistake
+    cout <<"congratulations,hurray!! you win!!";
+ }while(guess!=random);
 return 0;
 }
