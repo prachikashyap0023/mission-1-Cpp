@@ -56,7 +56,34 @@ int main() {
      }for(int g=1 ;g<=f ; g++){
      cout <<"* ";
      } cout <<"\n";
-    }
 
+
+      //vstar
+  int n =5;                      // galti n ko declare karo initialize ke bad 
+  for (int i = 1 ; i <= 5 ; i++){
+    for (int j =1 ; j<10 ; j++){
+      if ((i==j) ||( i== 2*n-j)) {
+      cout << "* "; }
+   else if ( (i!=j || i!= 2*n-j))
+   cout <<" ";
+} cout<<"\n";
+  }
+
+  //diamond pattern        mistake- pele space fhir star karna hai ulta nahi
+  int m =5 ;
+  for (int u = 1; u<=5 ; u++){
+    for (int v = 1; v<= 5-u; v++)
+    cout <<" ";
+    for (int v=1 ; v<=u ; v++)
+    cout << "*  ";
+  cout << "\n";}
+  for (int u =m-1; 1<=u ;u--)       //reverse kar raho ho jis point se
+{
+for (int v=1 ;v<=5-u ; v++)
+cout <<" ";
+for (int v=1;v<=u ; v++)
+cout<<"*  ";
+cout <<"\n";}
+      
     return 0;
 }
