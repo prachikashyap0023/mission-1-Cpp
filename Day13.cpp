@@ -49,6 +49,21 @@ for(int b =0;b<4;b++){                    // very very imp agar size s hai to ha
  break;}}
   
 (issorted=1)? cout<<"sorted" :cout<<"not sorted" ;     //ternary operator
+  
+                                          // QUE4  reversing of array
 
+int k ;
+cout<<"enter k";
+cin>>k;
+
+int arro[k];
+cout<<"enter elements";
+for(int i=0;i<k ; i++){
+cin>>arro[i];
+}
+
+for(int i=k-1; 0<=i;i--){          //reverse karne ke liye for wala statement chANGE KAR do,i ke terms me
+  cout<<arro[i]<<"\n";}
+  
   return 0;
 }
